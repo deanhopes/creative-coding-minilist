@@ -249,10 +249,8 @@ If you use Ableton Live, you can make instruments by [Max4Live](https://www.able
 #### One book: [Generative Design](http://www.generative-gestaltung.de/2/)
 > This book is a jump-start on coding strategies, with step-by-step tutorials for creating visual experiments that explore the possibilities of color, form, typography, and images. [Code examples](http://www.generative-gestaltung.de/2/) which can be viewed and edited in your browser are available for free on the book's website.
 
-#### One website:
-<!--* [ReCode](http://recodeproject.com/)
-* [Re-Coded](https://sfpc.io/recoded/) -->
-*[suggest one](https://github.com/CreativeCodeBerlin/creative-coding-minilist/issues)*
+#### One website: [Tim Rodenbroeker](https://timrodenbroeker.de/)
+> Tim Rodenbroeker's website offers a comprehensive curriculum for learning creative coding through Processing and p5.js. With 21 video courses containing 362 lessons, tutorials, and interviews with practitioners, it provides a structured path for designers interested in exploring programming as a creative practice.
 
 ## I want a drawing robot
 
